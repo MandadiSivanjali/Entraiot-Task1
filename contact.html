@@ -1,37 +1,87 @@
-
 <!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Contact Us</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Saree Elegance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-page="contact">
 
-    <nav class="navbar">
-        <h2 class="logo">Technova</h2>
+    <div id="site-header"></div>
 
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-
-    <section id="home" class="hero">
-        <h1>Contact Us</h1>
-
-        <p>We would love to hear from you!</p>
-
-        <div class="contact-details">
-            <p>Email: example@gmail.com</p>
-            <p>Phone: +91 9876543210</p>
-            <p>Location: India</p>
+    <section class="page-hero">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We would love to hear from you!</p>
         </div>
-
     </section>
 
-    <footer>
-        <p>@Technova</p>
-    </footer>
+    <section class="section">
+        <div class="container contact-grid">
 
+            <div class="contact-info reveal">
+                <h2>Get in Touch</h2>
+                <p>Need help choosing a saree or tracking an order? Reach out to us.</p>
+
+                <div class="info-card"><span>📧</span><div><h4>Email</h4><p>sareeelegance@example.com</p></div></div>
+                <div class="info-card"><span>📞</span><div><h4>Phone / WhatsApp</h4><p>+91 98765 43210</p></div></div>
+                <div class="info-card"><span>📍</span><div><h4>Location</h4><p>Guntur, Andhra Pradesh, India</p></div></div>
+                <div class="info-card"><span>🕘</span><div><h4>Working Hours</h4><p>Mon – Sat, 10:00 AM – 8:00 PM</p></div></div>
+            </div>
+
+            <form class="contact-form reveal" id="contact-form" novalidate>
+                <h2>Send a Message</h2>
+
+                <div class="field">
+                    <label for="c-name">Your Name</label>
+                    <input type="text" id="c-name" placeholder="Enter your name">
+                    <small class="error"></small>
+                </div>
+
+                <div class="field">
+                    <label for="c-email">Email</label>
+                    <input type="email" id="c-email" placeholder="you@example.com">
+                    <small class="error"></small>
+                </div>
+
+                <div class="field">
+                    <label for="c-phone">Phone (optional)</label>
+                    <input type="tel" id="c-phone" placeholder="10-digit mobile number">
+                    <small class="error"></small>
+                </div>
+
+                <div class="field">
+                    <label for="c-message">Message</label>
+                    <textarea id="c-message" rows="5" placeholder="How can we help you?"></textarea>
+                    <small class="error"></small>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Send Message</button>
+                <p class="form-success" id="form-success" hidden>✅ Thank you! We will get back to you shortly.</p>
+            </form>
+        </div>
+    </section>
+
+    <section class="section alt">
+        <div class="container narrow">
+            <div class="section-head reveal">
+                <span class="eyebrow">FAQ</span>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <details class="faq reveal"><summary>How long does delivery take?</summary><p>Most orders are delivered within 4–7 working days across India.</p></details>
+            <details class="faq reveal"><summary>Can I return a saree?</summary><p>Yes, unused sarees with tags can be returned within 7 days of delivery.</p></details>
+            <details class="faq reveal"><summary>Are your silk sarees authentic?</summary><p>Yes. We source directly from weavers and our silk sarees are Silk Mark certified.</p></details>
+            <details class="faq reveal"><summary>Do you offer Cash on Delivery?</summary><p>Yes, COD is available on selected pin codes. You can also pay via UPI or card.</p></details>
+        </div>
+    </section>
+
+    <div id="site-footer"></div>
+    <div id="overlay-root"></div>
+
+    <script src="script.js"></script>
 </body>
 </html>

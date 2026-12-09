@@ -1,39 +1,72 @@
-
 <!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>About Us</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Saree Elegance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-page="about">
 
-    <nav class="navbar">
-        <h2 class="logo">Technova</h2>
+    <div id="site-header"></div>
 
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-
-    <section id="home" class="hero">
-        <h1>About Us</h1>
-
-        <p>
-            Welcome to Technova!
-        </p>
-
-        <p>
-            This website is created using HTML, CSS and JavaScript.
-            Our aim is to create
-            beautiful and user-friendly websites.
-        </p>
-
+    <section class="page-hero">
+        <div class="container">
+            <h1>About Saree Elegance</h1>
+            <p>Tradition woven with elegance.</p>
+        </div>
     </section>
 
-    <footer>
-        <p>@Technova</p>
-    </footer>
+    <section class="section">
+        <div class="container about-grid">
+            <div class="about-art reveal">
+                <div class="p-art tall" style="--c1:#7a1230;--c2:#c2185b;--c3:#f5d98b"></div>
+                <div class="p-art small" style="--c1:#0f5c4d;--c2:#1f9d84;--c3:#f5d98b"></div>
+            </div>
+            <div class="about-text reveal">
+                <span class="eyebrow">Our Story</span>
+                <h2>Bringing India's Finest Weaves to Your Doorstep</h2>
+                <p>
+                    Saree Elegance began with a simple love for handloom. We work directly with
+                    weaving families across Kanchipuram, Varanasi, Mysore and Pochampally so that
+                    every saree you wear carries authentic craftsmanship and fair value.
+                </p>
+                <p>
+                    From everyday cottons to heirloom bridal silks, each piece is quality checked
+                    before it leaves our store. Our aim is to make shopping for sarees easy,
+                    trustworthy and joyful.
+                </p>
+                <ul class="check-list">
+                    <li>Authentic handloom &amp; silk-mark certified weaves</li>
+                    <li>Direct from weavers, fair prices</li>
+                    <li>Careful packaging and fast delivery across India</li>
+                    <li>Friendly support to help you choose</li>
+                </ul>
+            </div>
+        </div>
+    </section>
 
+    <section class="section alt">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Our Promise</span>
+                <h2>Why Shop With Us</h2>
+            </div>
+            <div class="values-grid">
+                <div class="value-card reveal"><span>🧵</span><h3>Authentic Craft</h3><p>Real zari, real silk and real handloom techniques.</p></div>
+                <div class="value-card reveal"><span>💎</span><h3>Premium Quality</h3><p>Every saree is inspected for finish, colour and durability.</p></div>
+                <div class="value-card reveal"><span>💝</span><h3>Fair Prices</h3><p>Buying directly from weavers means better value for you.</p></div>
+                <div class="value-card reveal"><span>🤝</span><h3>Customer First</h3><p>Easy returns and helpful support whenever you need us.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <div id="site-footer"></div>
+    <div id="overlay-root"></div>
+
+    <script src="script.js"></script>
 </body>
 </html>

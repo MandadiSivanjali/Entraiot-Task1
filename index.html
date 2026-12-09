@@ -1,36 +1,138 @@
-
 <!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Simple WebPage</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saree Elegance | Traditional & Designer Sarees Online</title>
+    <meta name="description" content="Shop Kanchipuram silk, Banarasi, cotton, designer and bridal sarees online at Saree Elegance.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+<body data-page="home">
 
-<body>
-    <nav class="navbar">
-        <h2 class="logo">Technova</h2>
+    <!-- Header (announcement bar, navbar, search, cart) is injected by script.js -->
+    <div id="site-header"></div>
 
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-    <section id="home" class="hero">
-        <h1>Welcome to Technova!</h1>
-        <p>
-            Hello! Welcome to Technova , You can know more about us and contact us!
-        </p>
-        <button onclick="showMessage()">
-            Click Me
-        </button>
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-bg">
+            <span class="orb orb1"></span>
+            <span class="orb orb2"></span>
+            <span class="orb orb3"></span>
+        </div>
 
-        <p id="message"></p>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="eyebrow">New Festive Collection 2026</span>
+                <h1>Elegance <em>Woven</em> in Every Thread</h1>
+                <p>
+                    Discover handpicked Kanchipuram silks, Banarasi brocades, soft cottons
+                    and modern designer sarees. Celebrate every occasion with timeless grace.
+                </p>
+                <div class="hero-buttons">
+                    <a href="collections.html" class="btn btn-primary">Shop Collection</a>
+                    <a href="collections.html?cat=bridal" class="btn btn-outline">Bridal Sarees</a>
+                </div>
+                <div class="hero-stats">
+                    <div><strong>10k+</strong><span>Happy Customers</span></div>
+                    <div><strong>500+</strong><span>Saree Designs</span></div>
+                    <div><strong>4.8★</strong><span>Average Rating</span></div>
+                </div>
+            </div>
 
+            <div class="hero-visual">
+                <div class="hero-card hc1 p-art" style="--c1:#7a1230;--c2:#c2185b;--c3:#f5d98b"></div>
+                <div class="hero-card hc2 p-art" style="--c1:#0f5c4d;--c2:#1f9d84;--c3:#f5d98b"></div>
+                <div class="hero-card hc3 p-art" style="--c1:#c98a1b;--c2:#f2c14e;--c3:#7a1230"></div>
+                <div class="float-badge">✨ Free shipping above ₹3,000</div>
+            </div>
+        </div>
     </section>
-        <footer>
-        <p>@Technova</p>
-    </footer>
-    <script src="Script.js"></script>
 
+    <!-- TRUST STRIP -->
+    <section class="trust">
+        <div class="container trust-grid">
+            <div class="trust-item reveal"><span>🚚</span><div><h4>Free Shipping</h4><p>On orders above ₹3,000</p></div></div>
+            <div class="trust-item reveal"><span>🧵</span><div><h4>Authentic Weaves</h4><p>Directly from weavers</p></div></div>
+            <div class="trust-item reveal"><span>↩️</span><div><h4>Easy Returns</h4><p>7-day return policy</p></div></div>
+            <div class="trust-item reveal"><span>🔒</span><div><h4>Secure Payments</h4><p>UPI, Cards & COD</p></div></div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Shop By Category</span>
+                <h2>Find the Perfect Saree for Every Occasion</h2>
+            </div>
+            <div class="category-grid" id="category-grid"></div>
+        </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="section alt">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Bestsellers</span>
+                <h2>Our Featured Collections</h2>
+                <p>Handpicked sarees loved by our customers.</p>
+            </div>
+            <div class="product-grid" id="featured-grid"></div>
+            <div class="center reveal"><a href="collections.html" class="btn btn-primary">View All Sarees</a></div>
+        </div>
+    </section>
+
+    <!-- OFFER BANNER -->
+    <section class="offer">
+        <div class="container offer-inner reveal">
+            <div>
+                <span class="eyebrow light">Limited Time Offer</span>
+                <h2>Special Festive Sale — Flat 10% Off</h2>
+                <p>Use code <strong>SAREE10</strong> at checkout on your cart. Offer ends soon!</p>
+                <a href="collections.html" class="btn btn-gold">Shop Now</a>
+            </div>
+            <div class="countdown" id="countdown">
+                <div><strong id="cd-d">00</strong><span>Days</span></div>
+                <div><strong id="cd-h">00</strong><span>Hours</span></div>
+                <div><strong id="cd-m">00</strong><span>Mins</span></div>
+                <div><strong id="cd-s">00</strong><span>Secs</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Customer Love</span>
+                <h2>What Our Customers Say</h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"The Kanchipuram silk saree is stunning. The zari work looks exactly like the photos and the delivery was quick."</p>
+                    <h5>— Lakshmi R., Hyderabad</h5>
+                </div>
+                <div class="testimonial reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"Soft cotton, perfect colours, and so comfortable for daily wear. I have already ordered three more."</p>
+                    <h5>— Priya S., Vijayawada</h5>
+                </div>
+                <div class="testimonial reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"Bought my sister's bridal saree here. Everyone in the family loved it. Amazing quality and service!"</p>
+                    <h5>— Anusha K., Guntur</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="site-footer"></div>
+    <div id="overlay-root"></div>
+
+    <script src="script.js"></script>
 </body>
 </html>
