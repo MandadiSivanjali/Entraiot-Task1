@@ -12,12 +12,9 @@ A simple, responsive website created using HTML, CSS, and JavaScript.
 - CSS styling and layout
 
 ## Technologies Used
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
 
 ## Live Website
-Paste your GitHub Pages link here.
-
-## Developer
-Sivanjali
+ https://mandadisivanjali.github.io/Entraiot-Task1/
