@@ -6,67 +6,132 @@
     <title>About Us | Saree Elegance</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="about">
 
     <div id="site-header"></div>
 
-    <section class="page-hero">
-        <div class="container">
-            <h1>About Saree Elegance</h1>
-            <p>Tradition woven with elegance.</p>
-        </div>
-    </section>
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <p class="crumbs"><a href="index.html">Home</a> / About Us</p>
+                <h1>About <em>Saree Elegance</em></h1>
+                <p>Tradition woven with elegance — the story behind our sarees.</p>
+            </div>
+        </section>
 
-    <section class="section">
-        <div class="container about-grid">
-            <div class="about-art reveal">
-                <div class="p-art tall" style="--c1:#7a1230;--c2:#c2185b;--c3:#f5d98b"></div>
-                <div class="p-art small" style="--c1:#0f5c4d;--c2:#1f9d84;--c3:#f5d98b"></div>
-            </div>
-            <div class="about-text reveal">
-                <span class="eyebrow">Our Story</span>
-                <h2>Bringing India's Finest Weaves to Your Doorstep</h2>
-                <p>
-                    Saree Elegance began with a simple love for handloom. We work directly with
-                    weaving families across Kanchipuram, Varanasi, Mysore and Pochampally so that
-                    every saree you wear carries authentic craftsmanship and fair value.
-                </p>
-                <p>
-                    From everyday cottons to heirloom bridal silks, each piece is quality checked
-                    before it leaves our store. Our aim is to make shopping for sarees easy,
-                    trustworthy and joyful.
-                </p>
-                <ul class="check-list">
-                    <li>Authentic handloom &amp; silk-mark certified weaves</li>
-                    <li>Direct from weavers, fair prices</li>
-                    <li>Careful packaging and fast delivery across India</li>
-                    <li>Friendly support to help you choose</li>
-                </ul>
-            </div>
-        </div>
-    </section>
+        <section class="about">
+            <div class="container">
 
-    <section class="section alt">
-        <div class="container">
-            <div class="section-head reveal">
-                <span class="eyebrow">Our Promise</span>
-                <h2>Why Shop With Us</h2>
+                <div class="about-grid">
+                    <div class="about-art reveal" aria-hidden="true">
+                        <div class="arch a1 p-art" style="--c1:#5b2a86;--c2:#b25fd1;--c3:#f5d98b"></div>
+                        <div class="arch a2 p-art" style="--c1:#c2410c;--c2:#f59e0b;--c3:#ffffff"></div>
+                        <div class="about-badge">
+                            <strong>100%</strong>
+                            <span>Authentic<br>handloom</span>
+                        </div>
+                    </div>
+
+                    <div class="about-copy reveal">
+                        <span class="eyebrow">Our Story</span>
+                        <h2>Woven with Love,<br>Delivered with <em>Care</em></h2>
+                        <p>
+                            Saree Elegance began with a simple love for handloom. We work directly
+                            with weaving families across Kanchipuram, Varanasi, Mysore and Pochampally,
+                            so every saree you wear carries real craftsmanship — and the weaver is paid fairly for it.
+                        </p>
+                        <p>
+                            From everyday cottons to heirloom bridal silks, each piece is inspected
+                            by hand before it leaves our store. Our promise is simple: shopping for
+                            sarees should feel easy, trustworthy and joyful.
+                        </p>
+
+                        <div class="about-stats">
+                            <div><strong><span class="count" data-target="10" data-suffix="k+">0</span></strong><small>Happy customers</small></div>
+                            <div><strong><span class="count" data-target="40" data-suffix="+">0</span></strong><small>Partner weavers</small></div>
+                            <div><strong><span class="count" data-target="28" data-suffix="">0</span></strong><small>States delivered</small></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pillars">
+                    <div class="pillar reveal"><span class="ico">🧵</span><h4>Authentic Craft</h4><p>Real zari, real silk and traditional handloom techniques.</p></div>
+                    <div class="pillar reveal"><span class="ico">💎</span><h4>Premium Quality</h4><p>Every saree is checked for finish, colour and durability.</p></div>
+                    <div class="pillar reveal"><span class="ico">💝</span><h4>Fair Prices</h4><p>Buying directly from weavers means better value for you.</p></div>
+                    <div class="pillar reveal"><span class="ico">🤝</span><h4>Customer First</h4><p>Easy returns and friendly help whenever you need it.</p></div>
+                </div>
+
+                <div class="journey reveal">
+                    <h3>From Loom to Your Doorstep</h3>
+                    <ol>
+                        <li><b>1</b><h5>Sourced</h5><p>Chosen directly from weaver families</p></li>
+                        <li><b>2</b><h5>Inspected</h5><p>Hand-checked for quality &amp; finish</p></li>
+                        <li><b>3</b><h5>Packed</h5><p>Wrapped with care in protective packaging</p></li>
+                        <li><b>4</b><h5>Delivered</h5><p>Shipped across India in 4–7 days</p></li>
+                    </ol>
+                </div>
+
+                <!-- Customer reviews (static grid, not a slider) -->
+                <div class="reviews">
+                    <div class="section-head reveal">
+                        <span class="eyebrow">Customer Reviews</span>
+                        <h2>Loved by Women Across India</h2>
+                        <p>Real words from the customers who wear our sarees.</p>
+                    </div>
+
+                    <div class="reviews-grid">
+                        <div class="rating-card reveal">
+                            <div class="big">4.8</div>
+                            <div class="stars">★★★★★</div>
+                            <small>Based on 1,240 reviews</small>
+                            <ul class="bars">
+                                <li><span>5★</span><i><b style="width:82%"></b></i><em>82%</em></li>
+                                <li><span>4★</span><i><b style="width:13%"></b></i><em>13%</em></li>
+                                <li><span>3★</span><i><b style="width:3%"></b></i><em>3%</em></li>
+                                <li><span>2★</span><i><b style="width:1%"></b></i><em>1%</em></li>
+                                <li><span>1★</span><i><b style="width:1%"></b></i><em>1%</em></li>
+                            </ul>
+                        </div>
+
+                        <div class="review-list">
+                            <article class="review reveal">
+                                <div class="rv-top"><span class="avatar" style="--c1:#6e0f2c;--c2:#c2185b">L</span><div><h5>Lakshmi R.</h5><small>Hyderabad · Verified buyer</small></div></div>
+                                <div class="stars">★★★★★</div>
+                                <p>“The Kanchipuram silk is stunning. The zari work looks exactly like the photos and it arrived in just 4 days.”</p>
+                                <small class="bought">Bought: Kanchipuram Royal Silk</small>
+                            </article>
+                            <article class="review reveal">
+                                <div class="rv-top"><span class="avatar" style="--c1:#0f5c4d;--c2:#35b59a">P</span><div><h5>Priya S.</h5><small>Vijayawada · Verified buyer</small></div></div>
+                                <div class="stars">★★★★★</div>
+                                <p>“Soft cotton, lovely colours and so comfortable for daily wear. I have already ordered three more.”</p>
+                                <small class="bought">Bought: Soft Handloom Cotton</small>
+                            </article>
+                            <article class="review reveal">
+                                <div class="rv-top"><span class="avatar" style="--c1:#8b0a1a;--c2:#e11d48">A</span><div><h5>Anusha K.</h5><small>Guntur · Verified buyer</small></div></div>
+                                <div class="stars">★★★★★</div>
+                                <p>“Bought my sister’s bridal saree here. Everyone in the family loved it. Amazing quality and service!”</p>
+                                <small class="bought">Bought: Bridal Kanjeevaram</small>
+                            </article>
+                            <article class="review reveal">
+                                <div class="rv-top"><span class="avatar" style="--c1:#5b2a86;--c2:#b25fd1">S</span><div><h5>Sravani M.</h5><small>Chennai · Verified buyer</small></div></div>
+                                <div class="stars">★★★★☆</div>
+                                <p>“Beautiful Banarasi with a rich pallu. The colour was a shade deeper than the photo, but I loved it even more.”</p>
+                                <small class="bought">Bought: Banarasi Katan Silk</small>
+                            </article>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="values-grid">
-                <div class="value-card reveal"><span>🧵</span><h3>Authentic Craft</h3><p>Real zari, real silk and real handloom techniques.</p></div>
-                <div class="value-card reveal"><span>💎</span><h3>Premium Quality</h3><p>Every saree is inspected for finish, colour and durability.</p></div>
-                <div class="value-card reveal"><span>💝</span><h3>Fair Prices</h3><p>Buying directly from weavers means better value for you.</p></div>
-                <div class="value-card reveal"><span>🤝</span><h3>Customer First</h3><p>Easy returns and helpful support whenever you need us.</p></div>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <div id="site-footer"></div>
     <div id="overlay-root"></div>
 
+    <script src="products.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
