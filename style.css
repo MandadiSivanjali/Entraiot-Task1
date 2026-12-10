@@ -1863,3 +1863,25 @@ footer .logo span, .footer-slim .logo span { color: var(--gold-l); }
         display: grid;
     }
 }
+
+/* FIX: MOBILE SEARCH BAR OVERLAPPING PAGE CONTENT */
+@media (max-width: 780px) {
+    .nav-inner {
+        height: auto !important;
+        min-height: 72px;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .navbar {
+        height: auto;
+    }
+
+    .search-wrap {
+        position: relative;
+        width: 100%;
+        flex-basis: 100%;
+        margin-left: 0;
+    }
+}
+
