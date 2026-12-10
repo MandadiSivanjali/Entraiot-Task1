@@ -1,82 +1,102 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Saree Elegance | Silk, Cotton, Banarasi & Bridal Sarees Online</title>
+
     <meta name="description" content="Shop authentic Kanchipuram silk, Banarasi, cotton, designer and bridal sarees online at Saree Elegance.">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body data-page="home">
 
-    <!-- Announcement bar, navbar (with search, wishlist, cart) are added by script.js -->
+    <!-- Header is added by script.js -->
     <div id="site-header"></div>
 
-    <!-- HOME = intro page only -->
     <main>
-        <section class="hero">
-            <div class="hero-bg" aria-hidden="true">
-                <span class="blob b1"></span>
-                <span class="blob b2"></span>
-                <span class="hero-dots"></span>
+
+        <!-- HERO SECTION -->
+        
+<!-- HOMEPAGE HERO BANNER -->
+<section class="hero hero-banner">
+
+    <!-- Banner background image -->
+    <img
+        src="images/hero-saree-models.jpg"
+        alt="Elegant traditional Indian silk saree collection"
+        class="hero-banner-image"
+    >
+
+    <!-- Dark overlay -->
+    <div class="hero-banner-overlay"></div>
+
+    <!-- Banner content -->
+    <div class="container hero-banner-content">
+
+        <div class="hero-banner-text">
+
+            
+
+            <h1>
+                Elegance Woven<br>
+                in Every <em>Thread.</em>
+            </h1>
+
+            <p>
+                Discover timeless sarees crafted for every beautiful occasion.
+            </p>
+
+            <div class="hero-banner-buttons">
+                <a href="collections.html" class="btn btn-primary">
+                    Explore Collection <span>→</span>
+                </a>
+
+                <a href="about.html" class="btn btn-ghost">
+                    Discover Our Story
+                </a>
             </div>
 
-            <div class="container hero-grid">
-                <div class="hero-copy">
-                    <span class="pill"><i></i> Festive Collection 2026</span>
-                    <h1>Draped in <em>Tradition,</em><br>Designed for Today</h1>
-                    <p class="lead">
-                        Handpicked Kanchipuram silks, Banarasi brocades, breezy cottons and
-                        bridal heirlooms — woven by master artisans and delivered to your door.
-                    </p>
-
-                    <div class="hero-cta">
-                        <a href="collections.html" class="btn btn-primary">Shop the Collection <span class="arrow">→</span></a>
-                        <a href="about.html" class="btn btn-ghost">Our Story</a>
-                    </div>
-
-                    <ul class="hero-stats">
-                        <li><strong><span class="count" data-target="10" data-suffix="k+">0</span></strong><small>Happy customers</small></li>
-                        <li><strong><span class="count" data-target="500" data-suffix="+">0</span></strong><small>Saree designs</small></li>
-                        <li><strong><span class="count" data-target="4.8" data-decimals="1" data-suffix="★">0</span></strong><small>Average rating</small></li>
-                    </ul>
-                </div>
-
-                <div class="hero-art" aria-hidden="true">
-                    <div class="arch arch-main p-art" style="--c1:#6e0f2c;--c2:#c2185b;--c3:#f5d98b"></div>
-                    <div class="arch arch-side p-art" style="--c1:#0f5c4d;--c2:#2fb596;--c3:#f5d98b"></div>
-
-                    <svg class="ring" viewBox="0 0 120 120">
-                        <defs><path id="ring-path" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
-                        <circle cx="60" cy="60" r="58" class="ring-bg"/>
-                        <text class="ring-text"><textPath href="#ring-path" textLength="272" lengthAdjust="spacing">PURE HANDLOOM • AUTHENTIC WEAVES • </textPath></text>
-                        <text x="60" y="68" text-anchor="middle" class="ring-star">✦</text>
-                    </svg>
-
-                    <div class="glass g-product">
-                        <span class="swatch p-art" style="--c1:#6e0f2c;--c2:#c2185b;--c3:#f5d98b"></span>
-                        <div>
-                            <small>Bestseller</small>
-                            <b>Kanchipuram Silk</b>
-                            <em>from ₹4,999</em>
-                        </div>
-                    </div>
-                    <div class="glass g-rating">
-                        <b>★ 4.8</b>
-                        <small>Loved by 10,000+ women</small>
-                    </div>
-                </div>
+            <div class="hero-banner-features">
+                <span>✦ Authentic Weaves</span>
+                <span>✦ Elegant Designs</span>
+                <span>✦ Timeless Tradition</span>
             </div>
-        </section>
+
+        </div>
+
+        <div class="hero-banner-side-note">
+            <span>THE ART OF</span>
+            <strong>Indian<br>Elegance</strong>
+            <small>Tradition meets modern style</small>
+        </div>
+
+    </div>
+
+    <div class="hero-banner-bottom">
+        <span>CELEBRATE EVERY MOMENT IN STYLE</span>
+        <span>01 — 2026</span>
+    </div>
+
+</section>
+
+
     </main>
 
+    <!-- Footer and overlays are added by script.js -->
     <div id="site-footer"></div>
     <div id="overlay-root"></div>
 
     <script src="products.js"></script>
     <script src="script.js"></script>
+
 </body>
 </html>

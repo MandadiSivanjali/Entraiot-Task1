@@ -4,11 +4,65 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us | Saree Elegance</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* About page saree image design */
+        .about-art {
+            position: relative;
+            min-height: 440px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .about-art .saree-photo {
+            position: absolute;
+            width: 58%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 180px 180px 12px 12px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .about-art .saree-photo:first-child {
+            left: 3%;
+            top: 15px;
+            z-index: 1;
+        }
+
+        .about-art .saree-photo:nth-child(2) {
+            right: 3%;
+            bottom: 10px;
+            z-index: 2;
+            border: 7px solid #fff;
+        }
+
+        .about-badge {
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            z-index: 3;
+        }
+
+        @media (max-width: 600px) {
+            .about-art {
+                min-height: 340px;
+            }
+
+            .about-art .saree-photo {
+                height: 270px;
+                width: 58%;
+            }
+        }
+    </style>
 </head>
+
 <body data-page="about">
 
     <div id="site-header"></div>
@@ -26,9 +80,16 @@
             <div class="container">
 
                 <div class="about-grid">
-                    <div class="about-art reveal" aria-hidden="true">
-                        <div class="arch a1 p-art" style="--c1:#5b2a86;--c2:#b25fd1;--c3:#f5d98b"></div>
-                        <div class="arch a2 p-art" style="--c1:#c2410c;--c2:#f59e0b;--c3:#ffffff"></div>
+
+                    <div class="about-art reveal">
+                        <img src="images/about-saree-1.jpg"
+                             alt="Beautiful traditional silk saree"
+                             class="saree-photo">
+
+                        <img src="images/about-saree-2.jpg"
+                             alt="Elegant handloom saree"
+                             class="saree-photo">
+
                         <div class="about-badge">
                             <strong>100%</strong>
                             <span>Authentic<br>handloom</span>
@@ -38,11 +99,13 @@
                     <div class="about-copy reveal">
                         <span class="eyebrow">Our Story</span>
                         <h2>Woven with Love,<br>Delivered with <em>Care</em></h2>
+
                         <p>
                             Saree Elegance began with a simple love for handloom. We work directly
                             with weaving families across Kanchipuram, Varanasi, Mysore and Pochampally,
                             so every saree you wear carries real craftsmanship — and the weaver is paid fairly for it.
                         </p>
+
                         <p>
                             From everyday cottons to heirloom bridal silks, each piece is inspected
                             by hand before it leaves our store. Our promise is simple: shopping for
@@ -55,6 +118,7 @@
                             <div><strong><span class="count" data-target="28" data-suffix="">0</span></strong><small>States delivered</small></div>
                         </div>
                     </div>
+
                 </div>
 
                 <div class="pillars">
@@ -74,7 +138,6 @@
                     </ol>
                 </div>
 
-                <!-- Customer reviews (static grid, not a slider) -->
                 <div class="reviews">
                     <div class="section-head reveal">
                         <span class="eyebrow">Customer Reviews</span>
@@ -103,18 +166,21 @@
                                 <p>“The Kanchipuram silk is stunning. The zari work looks exactly like the photos and it arrived in just 4 days.”</p>
                                 <small class="bought">Bought: Kanchipuram Royal Silk</small>
                             </article>
+
                             <article class="review reveal">
                                 <div class="rv-top"><span class="avatar" style="--c1:#0f5c4d;--c2:#35b59a">P</span><div><h5>Priya S.</h5><small>Vijayawada · Verified buyer</small></div></div>
                                 <div class="stars">★★★★★</div>
                                 <p>“Soft cotton, lovely colours and so comfortable for daily wear. I have already ordered three more.”</p>
                                 <small class="bought">Bought: Soft Handloom Cotton</small>
                             </article>
+
                             <article class="review reveal">
                                 <div class="rv-top"><span class="avatar" style="--c1:#8b0a1a;--c2:#e11d48">A</span><div><h5>Anusha K.</h5><small>Guntur · Verified buyer</small></div></div>
                                 <div class="stars">★★★★★</div>
                                 <p>“Bought my sister’s bridal saree here. Everyone in the family loved it. Amazing quality and service!”</p>
                                 <small class="bought">Bought: Bridal Kanjeevaram</small>
                             </article>
+
                             <article class="review reveal">
                                 <div class="rv-top"><span class="avatar" style="--c1:#5b2a86;--c2:#b25fd1">S</span><div><h5>Sravani M.</h5><small>Chennai · Verified buyer</small></div></div>
                                 <div class="stars">★★★★☆</div>
@@ -124,6 +190,7 @@
                         </div>
                     </div>
                 </div>
+
             </div>
         </section>
     </main>
