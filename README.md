@@ -25,11 +25,11 @@ Project Structure
 saree-website/
 │
 ├── index.html
+├── collections.html
 ├── about.html
 ├── contact.html
 ├── style.css
 ├── script.js
-└── images/
 
 How to Run the Project
 
