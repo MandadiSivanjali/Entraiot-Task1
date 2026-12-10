@@ -1815,3 +1815,51 @@ footer .logo span, .footer-slim .logo span { color: var(--gold-l); }
         letter-spacing: 1px;
     }
 }
+/* MOBILE NAVIGATION FIX */
+@media (max-width: 900px) {
+    .navbar {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .nav-inner {
+        position: relative;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: -5.5%;
+        right: -5.5%;
+        width: 111%;
+        background: #2c0b19;
+        padding: 0 5%;
+        max-height: 0;
+        overflow: hidden;
+        z-index: 1001;
+        transition: max-height 0.35s ease;
+    }
+
+    .nav-links.open {
+        max-height: 300px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+    }
+
+    .nav-links a {
+        display: block;
+        color: #fff8ed !important;
+        padding: 14px 0;
+        border-bottom: 1px solid rgba(255,255,255,0.15);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+        color: #dfc58f !important;
+    }
+
+    .hamburger {
+        display: grid;
+    }
+}
